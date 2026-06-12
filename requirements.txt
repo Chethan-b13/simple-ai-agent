@@ -1,0 +1,8 @@
+langchain
+langgraph
+
+ollama
+langchain-ollama
+
+pydantic
+requests
