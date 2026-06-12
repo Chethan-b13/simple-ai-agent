@@ -52,3 +52,15 @@ TOOL CALLS:
 - The agent demonstrates chaining tool calls: a weather lookup and a calculator.
 - Use the captured sample run to verify runtime behavior and logging.
 
+## Technologies
+
+- **Python 3.12**: runtime used for the agent.
+- **LangGraph**: orchestrates the agent graph, nodes, and conditional routing (`langgraph`).
+- **LangChain (Core)**: provides tools support and decorators used for tool wiring (`langchain_core`).
+- **Ollama / Llama 3**: LLM provider used via `langchain-ollama` and `ollama` (model: `llama3.1`).
+- **LangChain-Ollama**: glue between LangChain-style interfaces and the Ollama LLM (`langchain_ollama`).
+- **Pydantic**: typed data structures and validation.
+- **Requests**: HTTP client used by helpers or integrations when needed.
+- **Local tools**: `tools.py` exposes `calculator` and `get_weather` functions wired into the graph.
+
+
